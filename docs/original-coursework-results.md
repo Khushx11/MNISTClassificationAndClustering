@@ -5,7 +5,7 @@ The exact assignment dataset is **not included** in this public repository. Resu
 # MNIST Binary Classification: Digits 1 vs 7
 
 **Author:** Khush Bhavin Maru
-**Course:** Machine Learning Algorithms, Adelaide University (2026)
+**Course:** Machine Learning Algorithms, Adelaide University (Australia, 2026)
 
 Binary classification and clustering analysis on a subset of the
 MNIST dataset. The dataset contains only digits 1 and 7, with 100
@@ -195,4 +195,4 @@ calls those functions. No internet access or external APIs needed.
 ---
 
 **Author:** Khush Bhavin Maru
-**Course:** Machine Learning Algorithms, Adelaide University (2026)
+**Course:** Machine Learning Algorithms, Adelaide University (Australia, 2026)

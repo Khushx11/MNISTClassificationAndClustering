@@ -4,7 +4,7 @@
 
 A model can be accurate on conventional test images but become confidently wrong when handwriting changes. This experiment asks how a fixed two-class digit recogniser responds to controlled visual shifts, whether confidence aligns with observed correctness, and whether abstaining on uncertain examples changes the risk/coverage trade-off.
 
-It extends the original Adelaide University Machine Learning Algorithms exercise rather than replacing or retroactively altering its recorded coursework results.
+It extends the original Adelaide University (Australia) Machine Learning Algorithms exercise rather than replacing or retroactively altering its recorded coursework results.
 
 ## Fixed design
 

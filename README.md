@@ -1,8 +1,8 @@
 # Reliable Handwriting Classification: MNIST 1 vs 7
 
-Portfolio by [Khush Bhavin Maru](https://github.com/Khushx11) · Adelaide University MAAIM.
+Portfolio by [Khush Bhavin Maru](https://github.com/Khushx11) · Adelaide University (Australia) MAAIM.
 
-**Project timeline:** Individual Machine Learning Algorithms coursework in **2026** at Adelaide University, later extended with a held-out study of calibration, abstention and robustness.
+**Project timeline:** Individual Machine Learning Algorithms coursework in **2026** at Adelaide University (Australia), later extended with a held-out study of calibration, abstention and robustness.
 
 A reproducible machine-learning case study spanning classification, exploratory clustering, calibration, selective prediction, and robustness to distribution shifts. The reliability experiment expands the original coursework with a fully separate train/validation/test protocol.
 
@@ -17,7 +17,7 @@ On 2,163 held-out images, central occlusion increased both classification error 
 
 ## My contribution
 
-The original classification and clustering study was my individual Adelaide University coursework. The repository includes the analysis notebook, comparison of classification and clustering methods, and a later reliability extension evaluating calibration, abstention and corruptions on the official held-out MNIST split.
+The original classification and clustering study was my individual Adelaide University (Australia) coursework. The repository includes the analysis notebook, comparison of classification and clustering methods, and a later reliability extension evaluating calibration, abstention and corruptions on the official held-out MNIST split.
 
 ## Advanced reliability extension
 
