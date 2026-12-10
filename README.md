@@ -1,5 +1,9 @@
 # Reliable Handwriting Classification: MNIST 1 vs 7
 
+<!-- hosted-project-site -->
+[Open the hosted project preview](https://khushx11.github.io/MNISTClassificationAndClustering/) · GitHub Pages
+<!-- /hosted-project-site -->
+
 Portfolio by [Khush Bhavin Maru](https://github.com/Khushx11) · Adelaide University (Australia) MAAIM.
 
 **Project timeline:** Individual Machine Learning Algorithms coursework in **2026** at Adelaide University (Australia), later extended with a held-out study of calibration, abstention and robustness.
