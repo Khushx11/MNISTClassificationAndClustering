@@ -1,7 +1,7 @@
 # Reliable Handwriting Classification: MNIST 1 vs 7
 
 <!-- hosted-project-site -->
-[Open the hosted project preview](https://khushx11.github.io/MNISTClassificationAndClustering/) · GitHub Pages
+[Open the hosted project preview](https://khushx11-handwriting-classification.vercel.app/) · Vercel
 <!-- /hosted-project-site -->
 
 Portfolio by [Khush Bhavin Maru](https://github.com/Khushx11) · Adelaide University (Australia) MAAIM.
