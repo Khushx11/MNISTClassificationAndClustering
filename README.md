@@ -2,6 +2,8 @@
 
 <!-- hosted-project-site -->
 [Open the hosted project preview](https://khushx11-handwriting-classification.vercel.app/) · Vercel
+
+The interactive lab uses a two-class logistic model in the browser. The table reports held-out accuracy, mean confidence and calibration error. The clustering and selective prediction experiments are available in the repository.
 <!-- /hosted-project-site -->
 
 Portfolio by [Khush Bhavin Maru](https://github.com/Khushx11) · Adelaide University (Australia) MAAIM.
